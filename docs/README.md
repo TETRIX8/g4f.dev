@@ -1,3 +1,11 @@
+# G4F · документация
+
+Здесь собраны справка по GPT4Free, описание API и веб-чат проекта.
+
+Исходный репозиторий — [gpt4free/g4f.dev](https://github.com/gpt4free/g4f.dev).
+
+`#g4f` `#api` `#документация`
+
 ## G4F - Documentation
 
 Welcome to the GPT4Free (G4F) documentation hub! This guide provides everything you need to get started, understand the available features, and integrate G4F into your projects. Use the sections below to explore various aspects of the G4F ecosystem.
